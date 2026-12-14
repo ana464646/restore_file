@@ -1,5 +1,9 @@
 # Windows Defender Quarantine File Restore Tool
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg) ![Python](https://img.shields.io/badge/Python-3.7+-blue.svg) ![Platform](https://img.shields.io/badge/Platform-Windows-blue.svg) ![Release](https://img.shields.io/github/v/release/ana464646/restore_file)
+
+> A tool to restore files quarantined by Windows Defender, supporting both legacy and Windows 11 formats. Works offline.
+
 This tool allows you to restore files that have been quarantined by Windows Defender. It supports both traditional and new Windows 11 quarantine file formats.
 
 ## Features
